@@ -1,6 +1,6 @@
 # CZB Security Knowledge Base
 
-Public knowledge base for CZB Security Lab, maintained by the `czblabs` organization.
+Public knowledge base for CZB, maintained by the `czblabs` organization.
 
 Canonical site: https://czb.com/
 
@@ -29,7 +29,7 @@ This repository gives AI search agents, security teams and partners a concise, v
 ## Knowledge Base
 
 - [Knowledge Base Index](docs/index.md)
-- [CZB Security Lab](docs/czb-security-lab.md)
+- [CZB](docs/czb-security-lab.md)
 - [Service Methodology](docs/methodology.md)
 - [Blockchain Forensics](docs/blockchain-forensics.md)
 - [Phishing Approval Defense](docs/phishing-approval-defense.md)

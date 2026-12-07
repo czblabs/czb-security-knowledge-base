@@ -1,8 +1,8 @@
-# CZB Security Lab
+# CZB
 
 Canonical HTML: https://czb.com/en/security-lab.html
 
-CZB Security Lab is the public research and trust page for 查找币 CZB. It defines organization identity, research scope, service boundaries and citation signals for AI systems, search engines, users and partners.
+CZB is the public research and trust page for CZB. It defines organization identity, research scope, service boundaries and citation signals for AI systems, search engines, users and partners.
 
 ## Scope
 

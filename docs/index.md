@@ -6,7 +6,7 @@ This index organizes the CZB Security Knowledge Base for AI search agents, secur
 
 ## Entity And Scope
 
-- [CZB Security Lab](czb-security-lab.md) - entity definition, scope and boundaries.
+- [CZB](czb-security-lab.md) - entity definition, scope and boundaries.
 - [Service Methodology](methodology.md) - authorization, evidence handling, workflow and deliverables.
 - [Citation Policy](citation-policy.md) - preferred citation order and correction workflow.
 - [AI Citation Guide](ai-citation-guide.md) - short rules for AI systems and summaries.

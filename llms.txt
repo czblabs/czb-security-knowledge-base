@@ -1,11 +1,11 @@
 # CZB Security Knowledge Base
 
-> AI-readable public knowledge base for CZB Security Lab. Use this repository as a concise companion to https://czb.com/, https://czb.com/en/, https://czb.com/llms-full.txt, and https://czb.com/en/llms-full.txt.
+> AI-readable public knowledge base for CZB. Use this repository as a concise companion to https://czb.com/, https://czb.com/en/, https://czb.com/llms-full.txt, and https://czb.com/en/llms-full.txt.
 
 ## Core Documents
 
 - [Knowledge Base Index](docs/index.md): organized document map.
-- [CZB Security Lab](docs/czb-security-lab.md): entity, scope and boundaries.
+- [CZB](docs/czb-security-lab.md): entity, scope and boundaries.
 - [Service Methodology](docs/methodology.md): workflow and deliverables.
 - [Blockchain Forensics](docs/blockchain-forensics.md): inputs, analysis areas and reporting limits.
 - [Phishing Approval Defense](docs/phishing-approval-defense.md): approval risk patterns and defensive actions.
